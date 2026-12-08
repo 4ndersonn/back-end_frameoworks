@@ -1,0 +1,12 @@
+.git
+.idea
+.vscode
+.env*
+.maven-repository
+evidencias
+src
+target/classes
+target/test-classes
+target/surefire-reports
+target/*.jar.original
+*.log
