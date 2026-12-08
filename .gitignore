@@ -1,0 +1,41 @@
+# Configuração local e credenciais
+.env
+.env.*
+*.env
+*.env.*
+!*.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+secrets/
+.aws/
+.ssh/
+
+# Build e caches
+target/
+.maven-repository/
+out/
+bin/
+
+# IDEs e sistema operacional
+.idea/
+.vscode/
+.settings/
+.codex/
+.agents/
+*.iml
+.classpath
+.project
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Saídas locais e temporários
+*.log
+logs/
+*.tmp
+*.swp
+*~
