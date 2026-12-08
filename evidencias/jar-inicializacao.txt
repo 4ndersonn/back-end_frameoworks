@@ -1,0 +1,6 @@
+$ java -jar target/controle-equipamentos-0.0.1-SNAPSHOT.jar
+2026-12-08T16:08:05.261-03:00  INFO 12480 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-08T16:08:09.808-03:00  INFO 12480 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-08T16:08:09.822-03:00  INFO 12480 --- [           main] b.c.r.ControleEquipamentosApplication    : Started ControleEquipamentosApplication in 16.921 seconds (process running for 17.857)
+
+Linhas selecionadas do log local de 08/12/2026. A resposta HTTP está em jar-health.http.

@@ -1,0 +1,13 @@
+$ mvn test
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 13.07 s -- in br.com.robotica.controller.EquipamentoRoboticaControllerTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.074 s -- in br.com.robotica.service.EquipamentoRoboticaServiceTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+
+$ mvn clean package
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.031 s -- in br.com.robotica.controller.EquipamentoRoboticaControllerTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.465 s -- in br.com.robotica.service.EquipamentoRoboticaServiceTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+
+Linhas selecionadas das saídas integrais locais de 08/12/2026. O JAR gerado contém BOOT-INF/.

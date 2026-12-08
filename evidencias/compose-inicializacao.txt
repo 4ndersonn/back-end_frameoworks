@@ -1,0 +1,8 @@
+$ docker compose up --build -d
+#9 [3/3] COPY target/*.jar app.jar
+#9 DONE 2.4s
+ Image projeto1-api Built
+ Container projeto1-db-1 Healthy
+ Container projeto1-api-1 Started
+
+Linhas selecionadas da saída local de 08/12/2026. O estado dos serviços está em compose-ps.txt.

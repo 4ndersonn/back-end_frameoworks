@@ -1,0 +1,6 @@
+Início: 2026-12-08T16:07:51.8256787-03:00
+Comando: java -jar target/controle-equipamentos-0.0.1-SNAPSHOT.jar
+Banco: jdbc:postgresql://localhost:55432/robotica_db
+Actuator: HTTP 200
+GET /api/equipamentos: HTTP 200
+Fim: 2026-12-08T16:08:12.1275185-03:00
